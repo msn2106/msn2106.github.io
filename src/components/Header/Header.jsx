@@ -44,12 +44,13 @@ const header = () => {
                 delay: 1.2,
               }}
               className='text-light'>
-              Full Stack Developer
+              Full-Stack Engineer
             </motion.h3>
           </motion.div>
           <motion.p className='subPara' initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 1.6 }}>
-            Senior Software Developer specialized in NodeJS, NextJS, ReactJS and Azure Architecture. Handled CI/CD using Jenkins and Azure DevOps,
-            managed team, code reviews, cordinated with client for timely deliveries. Highly motivated and quick learner.
+            Full-stack engineer with 6 years of experience building high-impact features that drive revenue and retention, from automated lifecycle
+            triggers and third-party integrations to multi-tenant SaaS platforms. Experienced across React, Next.js, Node.js, Azure, AWS, event-driven
+            systems, and scalable cloud architecture.
           </motion.p>
           <CTA />
         </div>
